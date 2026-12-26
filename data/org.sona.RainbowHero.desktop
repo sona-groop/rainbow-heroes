@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Rainbow Heroes
+Comment=Animals, leprechauns and cupids deliver hearts and shamrocks. Catch what falls, paint rainbows and upgrade your hero.
+Exec=rainbow-hero
+Icon=org.sona.RainbowHero
+Terminal=false
+Categories=Game;Simulation;
+Keywords=hearts;shamrocks;rainbow;gold;idle;hero;accessible;blind;
